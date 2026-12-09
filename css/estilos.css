@@ -9,7 +9,7 @@ body{margin:0;background:#F6F4F0}
 .kick::after{content:"";width:64px;height:1px;background:currentColor;opacity:.6}
 
 /* ---------- reveal system ---------- */
-.ln{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+.ln{display:block;overflow:hidden;padding:0 .14em .22em;margin:0 -.14em -.22em}
 .ln>span{display:block}
 .armed [data-rv]:not(.in) .ln>span{transform:translate3d(0,112%,0)}
 .armed [data-rv]:not(.in) .fd{opacity:0;transform:translate3d(0,16px,0)}
